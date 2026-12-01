@@ -2,8 +2,45 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
     <title>Loading……</title>
-    <meta http-equiv="refresh" content="3; url=https://aweme.snssdk.com/aweme/v1/play/?video_id=v0200fg10000clpft7rc77u05vlttcu0&ratio=1080p&line=0">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body {
+            width: 100%;
+            height: 100%;
+            background: #000;
+            overflow: hidden;
+        }
+        .wrap {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: #000;
+        }
+    </style>
 </head>
+<body>
+    <div class="wrap">
+        <video
+            id="player"
+            controls
+            playsinline
+            webkit-playsinline
+            x5-playsinline
+            preload="metadata"
+            poster=""
+            src="game.mp4">
+            你的浏览器不支持视频播放。
+        </video>
+    </div>
+</body>
 </html>
